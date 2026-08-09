@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+data/
+.venv/
+venv/
+.streamlit/secrets.toml
+.streamlit_pid
+streamlit.log
+streamlit.log.err
